@@ -56,7 +56,7 @@ class VoiceActivity : Activity(), RecognitionListener {
         content.addView(Ui.secondaryButton(this, getString(R.string.voice_local_action)).apply {
             setOnClickListener {
                 val text = transcript.text.toString().trim().lowercase()
-                val action = mapOf("pause" to "pause", "暫停" to "pause", "resume" to "resume", "繼續" to "resume", "stop" to "stop", "停止" to "stop")[text]
+                val action = mapOf("pause" to "pause", "暫停" to "pause", "暂停" to "pause", "resume" to "resume", "繼續" to "resume", "继续" to "resume", "stop" to "stop", "停止" to "stop")[text]
                 if (action != null) LocalClient.execute(this@VoiceActivity, "media.control", JSONObject().put("action", action)) { status.text = it.toString(2) }
                 else if (text.startsWith("scene ") || text.startsWith("場景 ")) {
                     LocalClient.execute(this@VoiceActivity, "automation.run", JSONObject().put("id", text.substringAfter(' '))) { status.text = it.toString(2) }
