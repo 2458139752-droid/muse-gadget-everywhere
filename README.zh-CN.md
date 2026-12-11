@@ -5,3 +5,4 @@
 构建产物由 GitHub Actions 自动生成，在 Actions 页面的构建记录里下载 `muse-gadget-modern-debug`（适用于 ARM64 设备，如 iQOO Pad 2）或 `muse-gadget-universal-debug`。
 
 注意：自编译 APK 的签名与官方发布版不同，不能覆盖安装官方版；切换时需卸载重装并重新配对。
+好
